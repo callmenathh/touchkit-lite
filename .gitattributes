@@ -1,0 +1,7 @@
+# Asset Library / zip downloads: only ship the addon
+/demo export-ignore
+/project.godot export-ignore
+/icon.png export-ignore
+/media export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
